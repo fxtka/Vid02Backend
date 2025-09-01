@@ -7,6 +7,10 @@ app.get('/', (req, res) => {
   res.send('Hello World!')
 })
 
+app.get('/new', (req,res) => {
+  console.log("new")
+})
+
 app.get('/twitter',(req, res) =>{
     
     res.send('fatika')
